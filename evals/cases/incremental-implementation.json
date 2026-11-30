@@ -13,6 +13,10 @@
       {
         "prompt": "Ship this change behind a feature flag in thin slices",
         "top_k": 3
+      },
+      {
+        "prompt": "Add paging to the orders endpoint. Today it looks like this.",
+        "top_k": 1
       }
     ],
     "negative": [
@@ -23,6 +27,10 @@
       {
         "prompt": "Interview me to figure out the real requirements",
         "owner": "interview-me"
+      },
+      {
+        "prompt": "Write the API docs for this orders endpoint.",
+        "owner": "documentation-and-adrs"
       }
     ]
   },
